@@ -508,11 +508,7 @@ npm run dev
 
 ---
 
-## Screenshots
 
-> Add screenshots of the running application here before presenting.
-
----
 
 ## Future Scope
 
@@ -526,11 +522,8 @@ npm run dev
 
 ---
 
-## Authors
 
-- **Your Name** — Full-stack development, ML integration, UI/UX design
 
----
 
 ## License
 
